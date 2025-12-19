@@ -1,0 +1,8 @@
+# Protect uploads and submissions from direct access if needed
+<FilesMatch "\.(php)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Allow access to uploaded files
+Options -Indexes
